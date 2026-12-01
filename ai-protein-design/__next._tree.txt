@@ -1,6 +1,6 @@
-:HL["/_next/static/css/9fc82089792f1d8f.css","style"]
-:HL["/_next/static/css/ae1dd2ace837bd87.css","style"]
+:HL["/_next/static/css/14a2171e3566ea3e.css","style"]
+:HL["/_next/static/css/ba81b92908fd8337.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"oc","k":"ai-protein-design","s":["_not-found","_global-error","pl","robots.txt","sitemap.xml"]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"(english)","h":131184,"c":"$Q2"}]]
-0:{"b":"BztwEzPPyZbuKF05w34W6","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"Vj4Mq6HOWzhRpdX2zFDvc","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

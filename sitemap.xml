@@ -15,20 +15,6 @@
 <priority>1</priority>
 </url>
 <url>
-<loc>https://www.fusiomica.com/ai-protein-design/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://www.fusiomica.com/ai-protein-design/" />
-<xhtml:link rel="alternate" hreflang="pl" href="https://www.fusiomica.com/pl/ai-protein-design/" />
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://www.fusiomica.com/pl/ai-protein-design/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://www.fusiomica.com/ai-protein-design/" />
-<xhtml:link rel="alternate" hreflang="pl" href="https://www.fusiomica.com/pl/ai-protein-design/" />
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
 <loc>https://www.fusiomica.com/technology/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://www.fusiomica.com/technology/" />
 <xhtml:link rel="alternate" hreflang="pl" href="https://www.fusiomica.com/pl/technology/" />
@@ -53,6 +39,20 @@
 <loc>https://www.fusiomica.com/pl/drug-discovery/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://www.fusiomica.com/drug-discovery/" />
 <xhtml:link rel="alternate" hreflang="pl" href="https://www.fusiomica.com/pl/drug-discovery/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.fusiomica.com/ai-protein-design/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.fusiomica.com/ai-protein-design/" />
+<xhtml:link rel="alternate" hreflang="pl" href="https://www.fusiomica.com/pl/ai-protein-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.fusiomica.com/pl/ai-protein-design/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.fusiomica.com/ai-protein-design/" />
+<xhtml:link rel="alternate" hreflang="pl" href="https://www.fusiomica.com/pl/ai-protein-design/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
